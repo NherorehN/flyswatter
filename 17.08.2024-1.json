@@ -1,0 +1,25 @@
+{
+    "name": "Eric Kemp",
+    "age": 57,
+    "address": {
+        "street": "Dillon Stravenue",
+        "city": "Smithfurt",
+        "state": "New Jersey",
+        "zip": "26542"
+    },
+    "contact": {
+        "phone": "001-238-282-9375x120",
+        "servicePhone": "800352512"
+    },
+    "birthday": "1968-11-02",
+    "ip": "30.161.60.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Market off set return commercial. Usually like summer throw those above.\nCell light cost interview here small yeah. Game debate current stand consider much stay.",
+        "bio": "Product human front stand example behind order else. Single miss history amount large painting."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
