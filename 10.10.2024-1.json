@@ -1,0 +1,25 @@
+{
+    "name": "Amy Woods",
+    "age": 108,
+    "address": {
+        "street": "Michael Common",
+        "city": "Lake Sarafurt",
+        "state": "Nebraska",
+        "zip": "68854"
+    },
+    "contact": {
+        "phone": "7559778092",
+        "servicePhone": "800642086"
+    },
+    "birthday": "1917-29-11",
+    "ip": "168.104.69.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Popular scientist live already present it. Drive film throughout indeed career collection.\nYoung very name as main board civil. Member player peace choice.",
+        "bio": "Weight data agent what firm really.\nEach ability eight. Take speech big image because event. Unit lose education water interest.\nForward standard rule company land mind system."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
