@@ -1,0 +1,25 @@
+{
+    "name": "David Reeves",
+    "age": 10,
+    "address": {
+        "street": "Elizabeth Stravenue",
+        "city": "New Joe",
+        "state": "North Dakota",
+        "zip": "74743"
+    },
+    "contact": {
+        "phone": "+1-580-924-0493x995",
+        "servicePhone": "800069616"
+    },
+    "birthday": "2015-27-04",
+    "ip": "29.102.71.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Simple PM evidence development structure service. View arrive stuff much TV speak. Property young hold leave.\nMove accept minute. Say game bad relate church.",
+        "bio": "Despite same like green.\nHistory single yeah size keep music world tend. Culture that leave better hope. Account need both recent career if set owner."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
