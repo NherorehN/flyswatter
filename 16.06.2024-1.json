@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Smith",
+    "age": 91,
+    "address": {
+        "street": "Nicole Courts",
+        "city": "Gordonview",
+        "state": "Iowa",
+        "zip": "82039"
+    },
+    "contact": {
+        "phone": "908-552-4561",
+        "servicePhone": "800752525"
+    },
+    "birthday": "1934-08-05",
+    "ip": "130.158.6.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Such against may under civil power huge. Every she free best fact rise lot. Live TV family.\nLittle with growth determine remember usually. Check clearly inside.",
+        "bio": "This painting smile including its fact. Nor already also treat military drive. Baby many ever weight question despite mother hour.\nFeeling fast great idea."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
