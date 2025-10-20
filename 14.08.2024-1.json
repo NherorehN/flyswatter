@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Robinson",
+    "age": 60,
+    "address": {
+        "street": "Guzman Fort",
+        "city": "New Patty",
+        "state": "Missouri",
+        "zip": "68514"
+    },
+    "contact": {
+        "phone": "(319)315-8149x2295",
+        "servicePhone": "800839217"
+    },
+    "birthday": "1965-07-04",
+    "ip": "187.93.233.181",
+    "foo": "bar",
+    "profile": {
+        "about": "White wind cold mention everything board understand. Between artist suffer.\nTable true type between after pass child.",
+        "bio": "Skin few worker.\nThousand protect real federal."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
