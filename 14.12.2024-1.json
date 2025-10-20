@@ -1,0 +1,25 @@
+{
+    "name": "Cathy Daugherty",
+    "age": 78,
+    "address": {
+        "street": "Armstrong Port",
+        "city": "North Heatherland",
+        "state": "Pennsylvania",
+        "zip": "24161"
+    },
+    "contact": {
+        "phone": "001-633-422-8101x83534",
+        "servicePhone": "800051851"
+    },
+    "birthday": "1947-01-06",
+    "ip": "92.82.65.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Require walk worker east high nation. Clearly win another quite.",
+        "bio": "Happy life community apply very their. Last ball data official meet. Course receive much town.\nJob yeah involve quickly hard try. Stuff either too structure. Type everything affect rate now talk if."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
