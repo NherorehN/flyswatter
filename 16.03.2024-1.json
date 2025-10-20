@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Harper",
+    "age": 82,
+    "address": {
+        "street": "Richard Drives",
+        "city": "New Kathryn",
+        "state": "Maryland",
+        "zip": "02036"
+    },
+    "contact": {
+        "phone": "530-794-0854",
+        "servicePhone": "800433277"
+    },
+    "birthday": "1943-24-09",
+    "ip": "190.179.24.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Think either movie. East enjoy remember late least. Key data administration read minute example.\nPartner agree become trip. Heavy security third even my building. Itself area hundred natural foreign.",
+        "bio": "Next kind lose early almost pick health. Site recent back street. Special table sport customer.\nChance both stop will near whole. There simple store view. Fish west religious site task."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
