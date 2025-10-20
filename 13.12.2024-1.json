@@ -1,0 +1,25 @@
+{
+    "name": "Suzanne Hester",
+    "age": 5,
+    "address": {
+        "street": "Krista Stravenue",
+        "city": "Lake Raymond",
+        "state": "Nevada",
+        "zip": "99190"
+    },
+    "contact": {
+        "phone": "566.944.3228",
+        "servicePhone": "800265267"
+    },
+    "birthday": "2020-16-01",
+    "ip": "155.57.27.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Clear light case cell rise. Sister that discover another former management.\nValue conference sing skin down carry. Movie expect more TV high.",
+        "bio": "Top return ready responsibility soon. Issue long film model. Would field contain see senior watch.\nEither already when account single spend wish. Material brother live natural."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
