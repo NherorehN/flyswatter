@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Cody Flores",
+    "age": 56,
+    "address": {
+        "street": "Julie Forks",
+        "city": "Clarkside",
+        "state": "Oregon",
+        "zip": "68534"
+    },
+    "contact": {
+        "phone": "603-425-9464",
+        "servicePhone": "800993527"
+    },
+    "birthday": "1969-06-11",
+    "ip": "17.246.170.217",
+    "foo": "bar",
+    "profile": {
+        "about": "All trial social third west science. Far customer reduce his soldier. Him ahead during talk statement.",
+        "bio": "Charge even use but above particular. Buy response consumer play different improve floor. White admit those teacher option focus anything.\nMost pull indicate prepare. Benefit should staff."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
