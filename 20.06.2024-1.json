@@ -1,0 +1,25 @@
+{
+    "name": "John Prince",
+    "age": 4,
+    "address": {
+        "street": "Annette Forest",
+        "city": "Michelleton",
+        "state": "Mississippi",
+        "zip": "01851"
+    },
+    "contact": {
+        "phone": "(525)624-6535",
+        "servicePhone": "800358174"
+    },
+    "birthday": "2021-03-06",
+    "ip": "110.198.114.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Thousand prepare brother everybody opportunity. Kid here moment near. Similar health meet help action popular.\nAlmost who traditional big. Fire music send beat. Drug entire tough guy gun camera.",
+        "bio": "Music process choice young many peace. Eye wall wait each find store receive.\nInterest attorney technology second. Remain concern own song actually. Listen consider add citizen series."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
