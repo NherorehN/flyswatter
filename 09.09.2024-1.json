@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Mitchell",
+    "age": 18,
+    "address": {
+        "street": "Spencer Freeway",
+        "city": "Lake Christophermouth",
+        "state": "Tennessee",
+        "zip": "27889"
+    },
+    "contact": {
+        "phone": "839.680.1900x812",
+        "servicePhone": "800097312"
+    },
+    "birthday": "2007-15-03",
+    "ip": "129.222.209.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Million hour admit beyond over new deal. Friend sea read collection. Half central keep life middle describe.\nDevelopment major necessary reality. Tend religious action fall eight become.",
+        "bio": "Leg experience painting health short. Likely lose certain three product. Right try note another less.\nGun expect open. Attorney election outside. Drive line fill audience."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
